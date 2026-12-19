@@ -27,46 +27,49 @@ const CONFIG = {
       },
 
       manual: {
-        projects: [
-          'miaadnbz/saas-growth-retention-analytics',
-        ],
+        projects: ['miaadnbz/saas-growth-retention-analytics'],
       },
     },
 
     // Keep this empty until you have non-GitHub projects
     // that you want to present separately.
-   external: {
-  header: 'Kaggle Analytics Notebooks',
+    external: {
+      header: 'Kaggle Analytics Notebooks',
 
-  projects: [
-    {
-      title: 'E-commerce Funnel Analysis',
-      description:
-        'Analyzed customer progression through key conversion stages, identified major drop-off points, and translated funnel behaviour into recommendations for improving conversion performance.',
-      imageUrl: '/projects/ecommerce-funnel-analysis.png',
-      link:
-        'https://www.kaggle.com/code/miaadnabizadeh/e-commerce-funnel-analysis',
-    },
+      projects: [
+        {
+          title: 'E-commerce Funnel Analysis',
+          description:
+            'Built an ordered, per-session funnel (view, cart, purchase) by product category, found where shoppers drop off, and turned the findings into recommendations for improving conversion.',
+          imageUrl: '/projects/ecommerce-funnel-analysis.png',
+          link: 'https://www.kaggle.com/code/miaadnabizadeh/e-commerce-funnel-analysis',
+        },
 
-    {
-      title: 'A/B Testing Evaluation on Web Conversion',
-      description:
-        'Evaluated a web experiment using statistical hypothesis testing, assessed whether the observed conversion difference was significant, and communicated a practical business recommendation.',
-      imageUrl: '/projects/ab-testing-web-conversion.png',
-      link:
-        'https://www.kaggle.com/code/miaadnabizadeh/a-b-testing-evaluation-on-web-conversion',
-    },
+        {
+          title: 'A/B Testing Evaluation on Web Conversion',
+          description:
+            'Evaluated a web experiment with hypothesis testing, confidence intervals and a proper power check, showing what size of lift the test could detect, and gave a clear business recommendation.',
+          imageUrl: '/projects/ab-testing-web-conversion.png',
+          link: 'https://www.kaggle.com/code/miaadnabizadeh/a-b-testing-evaluation-on-web-conversion',
+        },
 
-    {
-      title: 'Customer Segmentation with RFM & SQL',
-      description:
-        'Used SQL and RFM analysis to segment customers by recency, frequency, and monetary value, creating actionable groups for retention, reactivation, and CRM campaigns.',
-      imageUrl: '/projects/rfm-customer-segmentation.png',
-      link:
-        'https://www.kaggle.com/code/miaadnabizadeh/customer-segmentation-rfm-analysis-with-sql',
+        {
+          title: 'Customer Segmentation with RFM & SQL',
+          description:
+            'Used SQL in BigQuery to score customers on recency, frequency and monetary value, then grouped them into six clear segments, each with a suggested retention, reactivation or CRM action.',
+          imageUrl: '/projects/rfm-customer-segmentation.png',
+          link: 'https://www.kaggle.com/code/miaadnabizadeh/customer-segmentation-rfm-analysis-with-sql',
+        },
+
+        {
+          title: 'Vehicle Insurance Cross-Sell: Who to Call',
+          description:
+            'Explored 381k insurance customers, compared logistic regression, XGBoost and LightGBM (AUC 0.858), and built a ranked call list where the top 30% of customers reach 79% of those interested.',
+          imageUrl: '/projects/vehicle-insurance-cross-sell.png',
+          link: 'https://www.kaggle.com/code/miaadnabizadeh/vehicle-insurance-cross-sell-who-to-call',
+        },
+      ],
     },
-  ],
-},
   },
 
   seo: {
@@ -93,7 +96,7 @@ const CONFIG = {
     dev: '',
     stackoverflow: '',
     discord: '',
-    telegram: '',  
+    telegram: '',
     website: 'miaadnbz.github.io',
 
     phone: '',
@@ -161,17 +164,10 @@ const CONFIG = {
 
     // A focused selection is more professional than
     // offering all 37 themes.
-    themes: [
-      'light',
-      'dark',
-      'corporate',
-      'business',
-      'lofi',
-      'nord',
-    ],
+    themes: ['light', 'dark', 'corporate', 'business', 'lofi', 'nord'],
   },
 
-footer: `© 2026 Miaad Nabizadeh · Built with
+  footer: `© 2026 Miaad Nabizadeh · Built with
   <a
     class="text-primary"
     href="https://github.com/arifszn/gitprofile"
